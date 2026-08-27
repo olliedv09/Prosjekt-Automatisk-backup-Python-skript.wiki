@@ -24,4 +24,4 @@ Dette prosjektet er et **enkelt Phyton-verktøy** designet for å ta _automatisk
 
 Kommando i terminal:
 
-  phyton backup.py --source /data --target /backup
+    phyton backup.py --source /data --target /backup
