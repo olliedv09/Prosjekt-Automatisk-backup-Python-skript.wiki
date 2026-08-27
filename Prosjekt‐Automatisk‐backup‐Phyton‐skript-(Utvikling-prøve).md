@@ -8,7 +8,7 @@ Dette prosjektet er et **enkelt Phyton-verktøy** designet for å ta _automatisk
 
 Følgende funksjoner er inkludert i nåværende versjon:
 
-- Automatisk komprimering via[Linken til FileZilla nettsiden:](https://filezilla-project.org/)
+- Automatisk komprimering via [Phyton Zipfile-library](https://docs.python.org/3/library/zipfile.html)
 - Loggføring av alle handlinger til en tekstfil.
 - Varsling på e-post dersom du får en feil.
 
