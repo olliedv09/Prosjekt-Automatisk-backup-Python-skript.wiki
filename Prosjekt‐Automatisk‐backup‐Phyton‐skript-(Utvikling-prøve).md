@@ -8,7 +8,7 @@ Dette prosjektet er et **enkelt Phyton-verktøy** designet for å ta _automatisk
 
 Følgende funksjoner er inkludert i nåværende versjon:
 
-- Automatisk komprimering via 
+- Automatisk komprimering via[Linken til FileZilla nettsiden:](https://filezilla-project.org/)
 - Loggføring av alle handlinger til en tekstfil.
 - Varsling på e-post dersom du får en feil.
 
@@ -19,4 +19,6 @@ Følg disse trinnene:
 1. Klon kildekoden fra GitHub.
 2. Installer nødvendige avhengigheter
 3. Kjør skript i terminalen.
+
+## Eksempel på kjøring:
 
