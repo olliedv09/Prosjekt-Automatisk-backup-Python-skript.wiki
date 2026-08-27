@@ -22,3 +22,6 @@ Dette prosjektet er et **enkelt Phyton-verktøy** designet for å ta _automatisk
 
 ## Eksempel på kjøring:
 
+Kommando i terminal:
+
+  phyton backup.py --source /data --target /backup
